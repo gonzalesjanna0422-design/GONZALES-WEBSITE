@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan Your Visit | Lake Apo Visitor Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">Lake Apo</a>
+    <input type="checkbox" id="menuToggle" class="menu-toggle" aria-label="Toggle menu">
+    <label for="menuToggle" class="menu-btn" aria-hidden="true">&#9776;</label>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="history&amp;ecology.html">History &amp; Ecology</a>
+      <a href="activities.html">Activities &amp; Gallery</a>
+      <a href="visit.html" class="active">Plan Your Visit</a>
+      <a href="contact.html" class="nav-cta">Contact / Book</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <p class="tag">Visitor Information</p>
+      <h1>Plan Your Visit</h1>
+      <p>Estimate your group's trip budget, review safety guidelines, and find directions to Barangay Guinoyoran.</p>
+    </section>
+
+    <section class="section reveal">
+      <h2>Trip Budget Estimator &amp; Rules</h2>
+      <p class="note">Rates in the calculator below are sample estimates only. Confirm official rates with lake management before visiting.</p>
+      <div class="two-col">
+        <div class="estimator-box">
+          <h3>Quick Trip Cost Estimator</h3>
+          <p>Adjust your group size and cottage option:</p>
+          <label>Number of Guests (est. ₱50/head)
+            <input type="number" id="calcGuests" min="1" max="100" value="4">
+          </label>
+          <label>Cottage Option
+            <select id="calcCottage">
+              <option value="0">No Cottage (Day Walk-in) – ₱0</option>
+              <option value="500">Small Lakeside Table – ₱500</option>
+              <option value="1200">Standard Floating Raft – ₱1,200</option>
+              <option value="2000">Large Group Raft Cottage – ₱2,000</option>
+            </select>
+          </label>
+          <div class="estimate-result">
+            <span>Estimated Total:</span>
+            <strong id="calcTotal">₱200</strong>
+          </div>
+        </div>
+
+        <div class="safety">
+          <h3>Visitor &amp; Safety Rules</h3>
+          <ul>
+            <li>Practice "Leave No Trace" and bring all trash back with you.</li>
+            <li>Swim only in designated areas and when permitted by staff.</li>
+            <li>Wear a life vest at all times when riding floating rafts.</li>
+            <li>Always supervise children closely near the water's edge.</li>
+            <li>Keep noise levels respectful to preserve the serene atmosphere.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="directions" class="section alt reveal">
+      <h2>Getting There &amp; FAQs</h2>
+      <div class="two-col">
+        <div>
+          <h3>Directions to Barangay Guinoyoran</h3>
+          <p>Lake Apo is approximately 11 km from the Valencia City proper. Travel by bus or van to Valencia City, then take local transport (habal-habal or private vehicle) toward Barangay Guinoyoran.</p>
+          <a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Lake+Apo+Valencia+Bukidnon">Open in Google Maps</a>
+        </div>
+        <div>
+          <h3>Frequently Asked Questions</h3>
+          <details>
+            <summary>Is there an entrance fee?</summary>
+            <p>Yes, minimal environmental/entrance and cottage fees apply. Confirm current rates with the lake’s management prior to your trip.</p>
+          </details>
+          <details>
+            <summary>What essentials should I bring?</summary>
+            <p>Bring drinking water, sun protection, extra clothes, snacks, and a dedicated bag for your trash.</p>
+          </details>
+          <details>
+            <summary>Can I reserve a cottage in advance?</summary>
+            <p>Yes! Use our <a href="contact.html">Contact / Book</a> page to send an inquiry for your preferred date.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Lake Apo Visitor Guide</strong> – Valencia City, Bukidnon, Philippines</p>
+    <p>A student project by Janna G. Gonzales, BSIT-2C. Not an official website.</p>
+    <p><a href="index.html">Return Home</a></p>
+  </footer>
+</body>
+</html>

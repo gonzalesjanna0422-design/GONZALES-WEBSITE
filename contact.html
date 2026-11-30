@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Booking | Lake Apo Visitor Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">Lake Apo</a>
+    <input type="checkbox" id="menuToggle" class="menu-toggle" aria-label="Toggle menu">
+    <label for="menuToggle" class="menu-btn" aria-hidden="true">&#9776;</label>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="history&amp;ecology.html">History &amp; Ecology</a>
+      <a href="activities.html">Activities &amp; Gallery</a>
+      <a href="visit.html">Plan Your Visit</a>
+      <a href="contact.html" class="nav-cta active">Contact / Book</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <p class="tag">Reservations &amp; Questions</p>
+      <h1>Contact / Book</h1>
+      <p>Fill out the form below and watch your reservation summary update live.</p>
+    </section>
+
+    <section class="section reveal">
+      <div class="two-col">
+        <div class="form-card">
+          <form id="bookForm">
+            <label>Full name
+              <input type="text" id="name" name="name" placeholder="Juan Dela Cruz" required minlength="2">
+            </label>
+            <label>Email or mobile number
+              <input type="text" id="contact" name="contact" placeholder="you@email.com or 09XXXXXXXXX" required minlength="5">
+            </label>
+            <label>Inquiry type
+              <select id="inquiryType" name="inquiryType">
+                <option value="cottage">Raft Cottage Reservation</option>
+                <option value="daytour">Day Tour / Group Visit</option>
+                <option value="general">General Question</option>
+              </select>
+            </label>
+            <label>Date of visit
+              <input type="date" id="date" name="date" required>
+            </label>
+            <label>Number of guests
+              <input type="number" id="guests" name="guests" min="1" max="100" value="2" required>
+            </label>
+            <label>Message (optional)
+              <textarea id="message" name="message" rows="3" placeholder="Preferred cottage size, estimated arrival time, or questions..."></textarea>
+            </label>
+            <button type="submit" class="btn">Send Inquiry</button>
+            <p id="thanks" role="status"></p>
+          </form>
+        </div>
+
+        <div>
+          <div id="liveSummary" class="summary-card"></div>
+          <div class="info-box" style="margin-top: 1.5rem;">
+            <h3>Visiting Hours</h3>
+            <p>Open daily from <strong>6:00 AM to 5:00 PM</strong>. Early morning visits are recommended for calm waters and cool weather.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Lake Apo Visitor Guide</strong> – Valencia City, Bukidnon, Philippines</p>
+    <p>A student project by Janna G. Gonzales, BSIT-2C. Not an official website.</p>
+    <p><a href="index.html">Return Home</a></p>
+  </footer>
+</body>
+</html>

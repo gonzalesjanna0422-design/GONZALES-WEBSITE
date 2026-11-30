@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activities &amp; Gallery | Lake Apo Visitor Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">Lake Apo</a>
+    <input type="checkbox" id="menuToggle" class="menu-toggle" aria-label="Toggle menu">
+    <label for="menuToggle" class="menu-btn" aria-hidden="true">&#9776;</label>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="history&amp;ecology.html">History &amp; Ecology</a>
+      <a href="activities.html" class="active">Activities &amp; Gallery</a>
+      <a href="visit.html">Plan Your Visit</a>
+      <a href="contact.html" class="nav-cta">Contact / Book</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <p class="tag">Things To Do</p>
+      <h1>Activities &amp; Gallery</h1>
+      <p>Filter activities by interest or click any gallery card to inspect scenic highlights.</p>
+    </section>
+
+    <section class="section reveal">
+      <h2>Activities &amp; Facilities</h2>
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" data-filter="all">All Activities</button>
+        <button type="button" class="filter-btn" data-filter="water">On the Water</button>
+        <button type="button" class="filter-btn" data-filter="relax">Relaxation &amp; Views</button>
+      </div>
+
+      <div class="cards">
+        <article class="card activity-card" data-category="relax">
+          <div class="icon">&#127956;</div>
+          <h3>Scenic Viewing</h3>
+          <p>Take in panoramic views of the calm green water framed by lush hills.</p>
+        </article>
+        <article class="card activity-card" data-category="relax">
+          <div class="icon">&#129466;</div>
+          <h3>Lakeside Picnics</h3>
+          <p>Unwind with family and friends in a cool, peaceful outdoor setting.</p>
+        </article>
+        <article class="card activity-card" data-category="relax">
+          <div class="icon">&#128247;</div>
+          <h3>Photography</h3>
+          <p>Capture misty mornings and golden reflections at sunrise or late afternoon.</p>
+        </article>
+        <article class="card activity-card" data-category="water">
+          <div class="icon">&#128738;</div>
+          <h3>Raft Cottages</h3>
+          <p>Cruise or float on bamboo raft cottages ideal for small and large groups.</p>
+        </article>
+      </div>
+      <div class="center-action">
+        <a href="contact.html" class="btn">Inquire About Raft Cottages</a>
+      </div>
+    </section>
+
+    <section class="section alt reveal">
+      <h2>Interactive Photo Gallery</h2>
+      <p class="note">Click any card to open a larger preview.</p>
+      <div class="gallery">
+        <div class="photo p1 gallery-item" data-bg="p1" data-title="Emerald Lake View" data-desc="Crystal-clear, calm crater waters reflecting the surrounding Bukidnon highlands.">
+          Emerald Lake View<span>Click to preview</span>
+        </div>
+        <div class="photo p2 gallery-item" data-bg="p2" data-title="Floating Raft Cottages" data-desc="Traditional bamboo floating cottages anchored along the shoreline for family gatherings.">
+          Floating Raft Cottages<span>Click to preview</span>
+        </div>
+        <div class="photo p3 gallery-item" data-bg="p3" data-title="Surrounding Hills" data-desc="Lush greenery and cool mountain breeze at 640 meters elevation.">
+          Surrounding Hills<span>Click to preview</span>
+        </div>
+        <div class="photo p4 gallery-item" data-bg="p4" data-title="Morning Sunrise" data-desc="Golden morning light lifting the mist off Lake Apo between 6:00 AM and 8:00 AM.">
+          Morning Sunrise<span>Click to preview</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-content">
+      <button type="button" id="closeLightbox" class="close-lightbox" aria-label="Close">&times;</button>
+      <div id="lightboxPreview" class="lightbox-preview p1"></div>
+      <h3 id="lightboxTitle">Title</h3>
+      <p id="lightboxDesc">Description</p>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong>Lake Apo Visitor Guide</strong> – Valencia City, Bukidnon, Philippines</p>
+    <p>A student project by Janna G. Gonzales, BSIT-2C. Not an official website.</p>
+    <p><a href="index.html">Return Home</a></p>
+  </footer>
+
+</body>
+</html>
