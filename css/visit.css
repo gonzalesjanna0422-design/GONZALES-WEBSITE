@@ -1,0 +1,55 @@
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.estimator-box {
+  background: #1F4D3A;
+  color: #fff;
+  padding: 1.7rem;
+  border-radius: 14px;
+}
+
+.estimator-box h3 {
+  color: #E3A72F;
+  margin-bottom: 0.5rem;
+}
+
+.estimator-box label {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.9rem;
+  font-weight: 600;
+}
+
+.estimate-result {
+  margin-top: 1.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.estimate-result strong {
+  font-size: 1.7rem;
+  color: #E3A72F;
+}
+
+.safety {
+  background: #fff6e0;
+  border-left: 5px solid #E3A72F;
+  padding: 1.6rem;
+  border-radius: 12px;
+}
+
+ul {
+  padding-left: 1.3rem;
+}
+
+ul li {
+  margin-bottom: 0.45rem;
+}

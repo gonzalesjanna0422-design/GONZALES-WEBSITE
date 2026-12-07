@@ -1,0 +1,46 @@
+.form-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+
+form {
+  display: grid;
+  gap: 1.1rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input,
+select,
+textarea {
+  padding: 0.7rem;
+  border: 1px solid #b9cfc6;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  background: #fdfdfd;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #2E8B8B;
+  border-color: transparent;
+}
+
+#thanks {
+  display: none;
+  background: #EAF4F1;
+  padding: 0.9rem;
+  border-radius: 8px;
+  border-left: 4px solid #1F4D3A;
+  font-weight: 600;
+  color: #1F4D3A;
+}
