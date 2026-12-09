@@ -109,8 +109,8 @@ nav a.active {
   display: flex;
   align-items: center;
   padding: 7rem 1.5rem 4rem;
-  background: linear-gradient(95deg, rgba(12, 34, 25, 0.85), rgba(18, 46, 34, 0.5)),
-    url('../image/lake-apo-bg.svg') center/cover no-repeat, var(--green);
+  background: linear-gradient(95deg, rgba(12, 34, 25, 0.85), rgba(18, 46, 34, 0.45)),
+    url('../image/shutterstock_1399074263.webp') center/cover no-repeat, var(--green);
   color: #fff;
 }
 
@@ -250,6 +250,25 @@ h3 {
 }
 
 /* Cards, Grids, Estimator, Gallery & Form */
+
+.card-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+  display: block;
+}
+
+/* Gallery photos */
+.photo img {
+  width: 100%;
+  height: 135px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  display: block;
+}
 .facts, .cards, .gallery {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
